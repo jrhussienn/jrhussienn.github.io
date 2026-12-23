@@ -85,7 +85,7 @@ body {
 .name {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(64px, 17vw, 208px);
+  font-size: clamp(72px, 21vw, 208px);
   line-height: 0.88;
   letter-spacing: -0.025em;
   margin: 0 0 clamp(30px, 5vw, 54px);
