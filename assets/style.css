@@ -277,3 +277,16 @@ body {
   html { scroll-behavior: auto; }
   .media img, .play span, .jump { transition: none; }
 }
+
+/* The player replaces the poster frame; keep the frame's shape in every case. */
+.work-item > iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #000;
+}
+
+@media (min-width: 700px) {
+  .work-item > iframe { aspect-ratio: 2.35 / 1; }
+}
