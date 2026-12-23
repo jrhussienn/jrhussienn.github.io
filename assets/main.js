@@ -93,7 +93,8 @@
     btn.replaceWith(frame);
   });
 
-  fetch('/content/works.json', { cache: 'no-cache' })
+  // Timestamped so the CDN never serves a stale copy after an edit.
+  fetch('/content/works.json?v=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (data) {
       var items = (data && data.items) || [];
