@@ -90,7 +90,10 @@
     frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen';
     frame.allowFullscreen = true;
     frame.loading = 'lazy';
-    btn.replaceWith(frame);
+    var box = document.createElement('div');
+    box.className = 'media';
+    box.appendChild(frame);
+    btn.replaceWith(box);
   });
 
   // Timestamped so the CDN never serves a stale copy after an edit.
