@@ -1,0 +1,35 @@
+# Fallback editor config (pagescms.org). Same content file as the /admin panel.
+media:
+  input: media
+  output: /media
+
+content:
+  - name: work
+    label: Selected work
+    type: file
+    path: content/works.json
+    format: json
+    fields:
+      - name: items
+        label: Works
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: meta
+            label: Label
+            type: string
+          - name: caption
+            label: Short line
+            type: string
+          - name: video
+            label: Video link
+            type: string
+          - name: poster
+            label: Poster frame
+            type: image
